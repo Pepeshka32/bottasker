@@ -17,6 +17,7 @@ dp = Dispatcher()
 scheduler = AsyncIOScheduler()
 
 
+
 # --- 1. Работа с базой данных ---
 async def init_db():
     async with aiosqlite.connect(DB_NAME) as db:
